@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Life Medical Store</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f9f7;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #2d8f83;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header img.logo {
+            position: absolute;
+            top: 15px;
+            left: 20px;
+            height: 50px;
+        }
+
+        nav {
+            background-color: #1c7267;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .product-category {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .category {
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            padding: 15px;
+            width: 30%;
+            margin: 10px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .category img {
+            width: 100px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background-color: #2d8f83;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            .category {
+                width: 100%;
+            }
+
+            header img.logo {
+                position: static;
+                display: block;
+                margin: 0 auto 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="https://via.placeholder.com/100x50?text=Logo" alt="Healthy Life Logo" class="logo">
+        <h1>Healthy Life Medical Store</h1>
+        <p>Your Trusted Partner in Health</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Medicines</a>
+        <a href="#">Health Products</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="content">
+        <h2>Welcome to Our Store</h2>
+        <p>We provide a wide range of quality medicines and health care products. Shop safely and conveniently!</p>
+
+        <h3>Our Categories</h3>
+        <div class="product-category">
+            <div class="category">
+                <img src="https://pixabay.com/photos/medicine-pills-medication-bottle-8287535/">
+                <h4>Prescription Medicines</h4>
+                <p>Certified drugs prescribed by doctors.</p>
+            </div>
+            <div class="category">
+                <img src="https://via.placeholder.com/100?text=OTC" alt="OTC Products">
+                <h4>OTC Products</h4>
+                <p>Over-the-counter medicines for everyday needs.</p>
+            </div>
+            <div class="category">
+                <img src="https://via.placeholder.com/100?text=Care" alt="Personal Care">
+                <h4>Personal Care</h4>
+                <p>Health supplements, hygiene, and wellness items.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Contact us at: +91 9876543210 | email: info@healthylifemedical.com</p>
+    </footer>
+
+</body>
+</html>

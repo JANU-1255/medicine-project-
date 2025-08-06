@@ -1,0 +1,119 @@
+Janvi@LAPTOP-T404NHLQ MINGW64 ~
+$ git config --global user.name "janvi"
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~
+$ git config --global user.email "janvipborana@gmail.com"
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~
+$ git config --list
+diff.astextplain.textconv=astextplain
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+filter.lfs.required=true
+http.sslbackend=schannel
+core.autocrlf=true
+core.fscache=true
+core.symlinks=false
+pull.rebase=false
+credential.helper=manager
+credential.https://dev.azure.com.usehttppath=true
+init.defaultbranch=master
+user.name=janvi
+user.email=janvipborana@gmail.com
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~
+$ mkdir rbims
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~
+$ cd
+Display all 40 possibilities? (y or n)
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~
+$ cd rbims
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims
+$ git init
+Initialized empty Git repository in C:/Users/Janvi/rbims/.git/
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims (master)
+$ ^C
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims (master)
+$ git status
+On branch master
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims (master)
+$ git config --global user.name "janvi"
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims (master)
+$ git config --global user.email "janvipborana@gmail.com"
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims (master)
+$ git config  user.name "janvi"
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims (master)
+$ git config user.email "janvipborana@gmail.com"
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        xyz.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims (master)
+$ git add xyz.txt
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   xyz.txt
+
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims (master)
+$ git commit -m "initial commit add xyz text file"
+[master (root-commit) 20263fe] initial commit add xyz text file
+ 1 file changed, 1 insertion(+)
+ create mode 100644 xyz.txt
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims (master)
+$ git log
+commit 20263fe11de772aa912426c143665d188671137a (HEAD -> master)
+Author: janvi <janvipborana@gmail.com>
+Date:   Thu Jul 24 09:45:37 2025 +0530
+
+    initial commit add xyz text file
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims (master)
+$ ^C
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims (master)
+$ mkdir sample-project
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims (master)
+$ cd sample-project
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims/sample-project (master)
+$ git init
+Initialized empty Git repository in C:/Users/Janvi/rbims/sample-project/.git/
+
+Janvi@LAPTOP-T404NHLQ MINGW64 ~/rbims/sample-project (master)
+$ echo"git is a version control system.">readme.txt"
+> git add realme.txt
+> git commit-m"add initial readme.txt"
+>
